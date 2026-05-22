@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Satellite Communications — Pentecost University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">🛰</span>
+        <span>SatComm</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#intro">Introduction</a></li>
+        <li><a href="#history">History</a></li>
+        <li><a href="#types">Orbit Types</a></li>
+        <li><a href="#frequency">Frequency Bands</a></li>
+        <li><a href="#ai">AI &amp; 5G</a></li>
+        <li><a href="#advantages">Advantages</a></li>
+        <li><a href="#challenges">Challenges</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="stars" id="stars"></div>
+    <div class="orbit-ring ring-1"></div>
+    <div class="orbit-ring ring-2"></div>
+    <div class="orbit-ring ring-3"></div>
+    <div class="satellite-dot dot-1"></div>
+    <div class="satellite-dot dot-2"></div>
+    <div class="hero-content">
+      <p class="hero-label">Pentecost University · Data Communication</p>
+      <h1 class="hero-title">Satellite<br /><em>Communications</em></h1>
+      <p class="hero-sub">How humanity conquered distance through orbit — exploring the principles, history, and future of global satellite networks.</p>
+      <div class="hero-meta">
+        <span>Nketiah Wilberforce · PUIT/24210081</span>
+        <span class="meta-dot">·</span>
+        <span>Dr. Harry Atieku-Boateng</span>
+        <span class="meta-dot">·</span>
+        <span>3rd May, 2026</span>
+      </div>
+      <a href="#intro" class="hero-cta">Explore</a>
+    </div>
+  </section>
+
+  <!-- ABSTRACT -->
+  <section class="abstract-band">
+    <div class="container">
+      <div class="abstract-grid">
+        <div class="abstract-label">Abstract</div>
+        <p class="abstract-text">Satellite communication has revolutionized global information exchange, providing coverage in areas where traditional terrestrial networks are physically limited. This work explores the principles, components, and applications of satellite communications — from orbital mechanics to artificial intelligence — examining how signals bridge continents through space.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRODUCTION -->
+  <section class="section" id="intro">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">01</span>
+        <h2>Introduction to Satellite Communication</h2>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-text">
+          <p>A communications satellite is an orbiting artificial earth satellite that receives a communications signal from a transmitting ground station, amplifies and possibly processes it, then transmits it back to earth for reception by one or more receiving ground stations. The satellite is an active transmission relay — similar in function to relay towers used in terrestrial microwave communications.</p>
+          <p>The commercial satellite communications industry began in the mid-1960s, progressing from an alternative exotic technology to a mainstream transmission medium pervasive in all elements of the global telecommunications infrastructure. Today's satellites offer extensive capabilities in data, voice, and video across fixed, broadcast, mobile, and private networks.</p>
+          <p>Communications by satellite offers features not readily available with terrestrial alternatives such as microwave, cable, or fiber — including vast geographic reach, broadcast capability to unlimited receivers at equal cost, and high capacity links reaching hundreds of Mbps.</p>
+        </div>
+        <div class="feature-cards">
+          <div class="feat-card">
+            <div class="feat-icon">📡</div>
+            <h3>Distance-Independent Costs</h3>
+            <p>Satellite transmission cost is essentially the same regardless of distance between earth stations — ideal for intercontinental links.</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon">📺</div>
+            <h3>Fixed Broadcast Costs</h3>
+            <p>Broadcasting from one ground terminal to thousands of receivers costs the same as broadcasting to one — a fundamental advantage.</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon">⚡</div>
+            <h3>High Capacity</h3>
+            <p>Typical satellites range from tens to hundreds of Mbps, supporting several hundred video channels or tens of thousands of voice links.</p>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon">🌍</div>
+            <h3>Diverse User Networks</h3>
+            <p>Large areas of earth are visible from any single satellite, linking many users simultaneously — on land, sea, or in the air.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section class="section dark-section" id="history">
+    <div class="container">
+      <div class="section-head light">
+        <span class="section-tag">02</span>
+        <h2>Historical Evolution of Satellite</h2>
+      </div>
+      <p class="section-intro light-text">The idea of a synchronous orbiting satellite is generally attributed to Arthur C. Clarke, whose landmark 1945 paper described a satellite at ~36,000 km that would appear fixed above the earth. From SPUTNIK I in 1957 to modern mega-constellations, this is the story of humanity reaching orbit.</p>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-year">1958</div>
+          <div class="timeline-card">
+            <h3>SCORE</h3>
+            <p>First communications by artificial satellite. Relayed a recorded voice message — including a Christmas message from President Eisenhower — before its batteries failed after 12 days. Operated on a 150 MHz uplink and 108 MHz downlink.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">1960</div>
+          <div class="timeline-card">
+            <h3>ECHO &amp; COURIER</h3>
+            <p>ECHO used 30m+ aluminized Mylar spheres as passive reflectors — visible to the naked eye. COURIER was the first to use solar cells for power, operating for 17 days before a command system failure ended operations.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">1962</div>
+          <div class="timeline-card">
+            <h3>TELSTAR</h3>
+            <p>First active wideband communications satellites, operated at 6.4 GHz uplink / 4.2 GHz downlink — establishing the foundation for C-band, still the dominant fixed satellite service band worldwide. Enabled live TV between the US, UK, and France.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">1963</div>
+          <div class="timeline-card">
+            <h3>SYNCOM &amp; WESTFORD</h3>
+            <p>SYNCOM provided first communications from a synchronous satellite, pioneering station-keeping and orbital control. WESTFORD dispersed millions of copper dipoles as resonant reflectors — representing the end of passive communications experiments.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">1965</div>
+          <div class="timeline-card">
+            <h3>EARLYBIRD (INTELSAT I)</h3>
+            <p>First commercial operational synchronous communications satellite. Operations between the US and Europe began June 28, 1965 — widely recognized as the birth of commercial satellite communications. Two 25 MHz transponders at C-band.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">1966–74</div>
+          <div class="timeline-card">
+            <h3>ATS Series</h3>
+            <p>NASA's Applications Technology Satellites pioneered multiple access communications, the first full-earth photography, cross-strap operations, and educational broadcast television — including a direct satellite TV experiment reaching 2,000 villages in India.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">1972</div>
+          <div class="timeline-card">
+            <h3>ANIK A</h3>
+            <p>First domestic commercial communications satellite, launched for Telsat Canada. 12 transponders at C-band with a single beam covering most of Canada. Defined the model for national satellite services for decades.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">1976</div>
+          <div class="timeline-card">
+            <h3>CTS — Ku-Band Breakthrough</h3>
+            <p>Joint NASA/Canadian satellite proved that a 200-watt Ku-band transmitter could deliver television and two-way voice to 120 cm diameter ground terminals — opening the door to direct-to-home broadcasting.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ORBIT TYPES -->
+  <section class="section" id="types">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">03</span>
+        <h2>Types of Satellite by Orbit</h2>
+      </div>
+      <p class="section-intro">The orbit determines everything: coverage area, signal delay, number of satellites needed, and ideal applications. Choosing the right orbit is the first critical engineering decision for any satellite mission.</p>
+
+      <div class="orbit-viz">
+        <div class="earth-core">🌍</div>
+        <div class="orbit-label leo">LEO<br/><small>160–1,500 km</small></div>
+        <div class="orbit-label meo">MEO<br/><small>5,000–20,000 km</small></div>
+        <div class="orbit-label geo">GEO<br/><small>35,786 km</small></div>
+      </div>
+
+      <div class="orbit-cards">
+        <div class="orbit-card leo-card">
+          <div class="orbit-badge">LEO</div>
+          <h3>Low Earth Orbit</h3>
+          <div class="orbit-stat">160 – 1,500 km</div>
+          <p>Orbital period of 90–120 minutes — up to 16 passes per day. Ideal for high-resolution earth observation, remote sensing, and real-time imagery. Used by Starlink (4,425 satellites) and Iridium NEXT (66 satellites).</p>
+          <ul class="orbit-pros">
+            <li>Low latency (~20ms)</li>
+            <li>High resolution imaging</li>
+            <li>Real-time data transmission</li>
+          </ul>
+        </div>
+
+        <div class="orbit-card meo-card">
+          <div class="orbit-badge">MEO</div>
+          <h3>Medium Earth Orbit</h3>
+          <div class="orbit-stat">5,000 – 20,000 km</div>
+          <p>Orbital period of 2–12 hours. The home of GPS, GLONASS, and Galileo navigation constellations. High-throughput MEO constellations now provide low-latency broadband to commercial and government organizations.</p>
+          <ul class="orbit-pros">
+            <li>Navigation &amp; GPS systems</li>
+            <li>Balance of coverage vs. latency</li>
+            <li>Fewer satellites for global coverage than LEO</li>
+          </ul>
+        </div>
+
+        <div class="orbit-card geo-card">
+          <div class="orbit-badge">GEO</div>
+          <h3>Geostationary Orbit</h3>
+          <div class="orbit-stat">35,786 km</div>
+          <p>Orbital period matches Earth's rotation — appearing fixed from the ground. Just three evenly-spaced satellites provide near-global coverage. Perfect for always-on services like TV, telephony, and weather monitoring.</p>
+          <ul class="orbit-pros">
+            <li>Fixed antenna pointing</li>
+            <li>Wide area coverage</li>
+            <li>TV, radio &amp; weather</li>
+          </ul>
+        </div>
+
+        <div class="orbit-card sso-card">
+          <div class="orbit-badge">SSO</div>
+          <h3>Sun-Synchronous Orbit</h3>
+          <div class="orbit-stat">600 – 800 km</div>
+          <p>Passes over any given location at the same local solar time every day — providing consistent lighting for imaging. Ideal for earth observation and environmental monitoring missions.</p>
+          <ul class="orbit-pros">
+            <li>Consistent solar illumination</li>
+            <li>Environmental monitoring</li>
+            <li>Polar region coverage</li>
+          </ul>
+        </div>
+
+        <div class="orbit-card gto-card">
+          <div class="orbit-badge">GTO</div>
+          <h3>Geostationary Transfer Orbit</h3>
+          <div class="orbit-stat">Transfer path</div>
+          <p>A highly elliptical intermediate orbit used to move satellites from their launch trajectory to GEO. Rockets drop payloads here, then satellite engines fire to complete the journey — minimizing fuel use.</p>
+          <ul class="orbit-pros">
+            <li>Fuel-efficient transfer path</li>
+            <li>Used by Falcon 9 &amp; Ariane 5</li>
+            <li>Temporary staging orbit</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREQUENCY BANDS -->
+  <section class="section freq-section" id="frequency">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">04</span>
+        <h2>Satellite Frequency Bands</h2>
+      </div>
+      <p class="section-intro">Following the Titanic disaster of 1912 — where 1,500 lives were lost partly due to unregulated, chaotic radio spectrum — the world recognized the need for structured frequency allocation. Satellite communications typically operate between 1 GHz and 40 GHz, subdivided into lettered bands.</p>
+
+      <div class="freq-spectrum">
+        <div class="spectrum-bar">
+          <div class="band l-band" style="width:8%">L</div>
+          <div class="band s-band" style="width:8%">S</div>
+          <div class="band c-band" style="width:10%">C</div>
+          <div class="band x-band" style="width:9%">X</div>
+          <div class="band ku-band" style="width:12%">Ku</div>
+          <div class="band k-band" style="width:10%">K</div>
+          <div class="band ka-band" style="width:13%">Ka</div>
+          <div class="band q-band" style="width:10%">Q</div>
+          <div class="band v-band" style="width:20%">V</div>
+        </div>
+        <div class="spectrum-labels">
+          <span>1 GHz</span>
+          <span>2 GHz</span>
+          <span>4 GHz</span>
+          <span>8 GHz</span>
+          <span>12 GHz</span>
+          <span>18 GHz</span>
+          <span>26.5 GHz</span>
+          <span>40 GHz</span>
+          <span>75 GHz</span>
+        </div>
+      </div>
+
+      <div class="band-grid">
+        <div class="band-card">
+          <div class="band-header l-color">L Band <span>1–2 GHz</span></div>
+          <p>Mobile satellite services, GPS/GNSS, satellite radio (SiriusXM). Penetrates obstacles well — ideal for IoT connectivity in agriculture, energy &amp; transportation.</p>
+        </div>
+        <div class="band-card">
+          <div class="band-header s-color">S Band <span>2–4 GHz</span></div>
+          <p>Weather radar, meteorological observation, radio astronomy. Penetrates clouds and heavy rain — valuable for emergency communications and maritime safety.</p>
+        </div>
+        <div class="band-card">
+          <div class="band-header c-color">C Band <span>4–8 GHz</span></div>
+          <p>Trusted for long-distance telecommunications, satellite TV broadcasting, VSAT systems in remote areas. Preferred range for weather radar with good atmospheric penetration.</p>
+        </div>
+        <div class="band-card">
+          <div class="band-header x-color">X Band <span>8–12 GHz</span></div>
+          <p>Specialized for military communications — command, control, intelligence gathering. Provides secure, high-data-rate, interference-resistant links. Also used in scientific radio telescopes.</p>
+        </div>
+        <div class="band-card">
+          <div class="band-header ku-color">Ku Band <span>12–18 GHz</span></div>
+          <p>Direct-to-home (DTH) satellite television, VSAT communications, broadband internet in rural areas. Used on ships, aircraft, and oil rigs for crew communication.</p>
+        </div>
+        <div class="band-card">
+          <div class="band-header ka-color">Ka Band <span>26.5–40 GHz</span></div>
+          <p>Cutting-edge broadband internet, in-flight WiFi, UHD satellite TV. Enhanced radar imaging and military comms. High-resolution earth observation for agriculture, forestry &amp; urban planning.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI & 5G -->
+  <section class="section dark-section" id="ai">
+    <div class="container">
+      <div class="section-head light">
+        <span class="section-tag">05</span>
+        <h2>Artificial Intelligence &amp; 5G Integration</h2>
+      </div>
+
+      <div class="ai-grid">
+        <div class="ai-card">
+          <div class="ai-icon">🤖</div>
+          <h3>Beam Hopping with AI</h3>
+          <p>Conventional satellite systems have fixed, uniformly distributed resources — causing mismatches between supply and demand across spot beams. AI-based Deep Reinforcement Learning (DRL) solves the beam illumination design problem, modelling it as a Markov Decision Process. Results: 52.2% reduction in transmission delay and 11.4% improvement in system throughput.</p>
+        </div>
+
+        <div class="ai-card">
+          <div class="ai-icon">📶</div>
+          <h3>5G Compatibility Phase</h3>
+          <p>Current satellite systems can be built primarily on 5G technology, reusing key components — LDPC channel coding for data, Polar coding for control channels, and supporting both OFDM and DFT-s-OFDM waveforms. DFT-s-OFDM's lower Peak-to-Average Power Ratio makes it especially suited for satellite power amplifiers.</p>
+        </div>
+
+        <div class="ai-card">
+          <div class="ai-icon">🚀</div>
+          <h3>6G Integration Phase</h3>
+          <p>The future involves seamless integration of high, medium, and low orbit satellite communications with ground mobile networks within 6G. LEO satellites and the Internet in Space are becoming central to next-generation connectivity, with SpaceX's Starlink already demonstrating the viability of large-scale LEO constellations.</p>
+        </div>
+
+        <div class="ai-card">
+          <div class="ai-icon">📡</div>
+          <h3>Doppler &amp; Synchronization</h3>
+          <p>LEO satellites create significant Doppler shift challenges for frequency synchronization. Two approaches — closed-loop (base station-indicated correction) and open-loop (UE self-correction using ephemeris and GNSS) — address this. Residual Doppler values range from 1–2 kHz in L-band to 20–30 kHz in Ka-band.</p>
+        </div>
+      </div>
+
+      <div class="deficiencies">
+        <h3>Current Deficiencies in Satellite Standards</h3>
+        <div class="def-grid">
+          <div class="def-item">
+            <span class="def-num">01</span>
+            <div>
+              <strong>High Latency</strong>
+              <p>GEO satellites impose high round-trip latency, significantly affecting real-time applications like video conferencing and online gaming.</p>
+            </div>
+          </div>
+          <div class="def-item">
+            <span class="def-num">02</span>
+            <div>
+              <strong>Limited Bandwidth</strong>
+              <p>Total bandwidth capacity is relatively limited; in high-demand periods, bandwidth sharing causes speeds to drop below modern broadband expectations.</p>
+            </div>
+          </div>
+          <div class="def-item">
+            <span class="def-num">03</span>
+            <div>
+              <strong>High Cost</strong>
+              <p>Satellite launch, ground station construction, and user terminal equipment make deployment far more expensive than terrestrial networks.</p>
+            </div>
+          </div>
+          <div class="def-item">
+            <span class="def-num">04</span>
+            <div>
+              <strong>Interference Vulnerability</strong>
+              <p>Satellite signals are easily affected by weather — especially at high frequency Ka-band — and adapt poorly to blockage or jamming.</p>
+            </div>
+          </div>
+          <div class="def-item">
+            <span class="def-num">05</span>
+            <div>
+              <strong>Spectrum Competition</strong>
+              <p>Satellite and terrestrial systems must share limited spectrum resources, creating increasingly tight allocation as broadband demand grows.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADVANTAGES & DISADVANTAGES -->
+  <section class="section" id="advantages">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">06</span>
+        <h2>Advantages &amp; Disadvantages</h2>
+      </div>
+
+      <div class="adv-grid">
+        <div class="adv-col pros-col">
+          <div class="adv-header">
+            <span class="adv-icon">✅</span>
+            <h3>Advantages</h3>
+          </div>
+          <ul class="adv-list">
+            <li>Wide geographic coverage — particularly effective for sparsely populated and remote areas</li>
+            <li>High bandwidth with broadcast capability to unlimited receivers at fixed cost</li>
+            <li>Mobile communications independent of physical location</li>
+            <li>Applications span TV broadcasting, weather forecasting, GPS navigation, military intelligence, internet services, and more</li>
+            <li>Security provided through coding and decoding equipment at the terminal level</li>
+            <li>Point-to-multipoint communication is native and economical</li>
+            <li>Satellite cost is independent of distance — favors intercontinental transmission</li>
+            <li>24-hour continuous communication capability</li>
+            <li>High-quality components designed for extreme space conditions</li>
+            <li>Earth stations can be relocated relatively quickly in critical conditions</li>
+          </ul>
+        </div>
+
+        <div class="adv-col cons-col">
+          <div class="adv-header">
+            <span class="adv-icon">⚠️</span>
+            <h3>Disadvantages</h3>
+          </div>
+          <ul class="adv-list">
+            <li>Very high design, development, launch, and insurance costs</li>
+            <li>Propagation delay: 270–320 milliseconds round-trip can cause echo on voice calls</li>
+            <li>Difficult and costly to repair once in orbit — often not repairable at all</li>
+            <li>Frequency congestion as spectrum demand grows</li>
+            <li>Weather events and solar phenomena (sunspots) can interfere with signals</li>
+            <li>Requires ongoing station-keeping monitoring and fuel expenditure to maintain orbit</li>
+            <li>Free space path loss is significant</li>
+            <li>Requires high-power transmitters and large-diameter antennas</li>
+            <li>Efficiency of satellite components degrades over operational lifetime</li>
+            <li>Launching into orbit remains an expensive and technically demanding process</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SATELLITE BUS -->
+  <section class="section bus-section">
+    <div class="container">
+      <h2 class="bus-title">The Satellite Bus</h2>
+      <p class="section-intro">A satellite is composed of two primary parts: the <strong>satellite bus</strong> (ensuring orbit and operation) and the <strong>mission payload</strong> (delivering specific functions). Think of the bus as the car's engine and drivetrain; the payload as the specialised equipment it carries.</p>
+      <div class="bus-grid">
+        <div class="bus-card">
+          <div class="bus-icon">🏗️</div>
+          <h4>Structural &amp; Thermal Control</h4>
+          <p>Maintains structural integrity through launch vibrations and protects components from extreme space temperatures.</p>
+        </div>
+        <div class="bus-card">
+          <div class="bus-icon">⚡</div>
+          <h4>Power &amp; Solar Arrays</h4>
+          <p>Generates electrical power via solar panels, stores it in batteries, and distributes power to all subsystems.</p>
+        </div>
+        <div class="bus-card">
+          <div class="bus-icon">📡</div>
+          <h4>Comms &amp; Data Processing</h4>
+          <p>Receives radio commands from the ground, delivers them to onboard devices, and wirelessly transmits data back.</p>
+        </div>
+        <div class="bus-card">
+          <div class="bus-icon">🎯</div>
+          <h4>Attitude &amp; Orbit Control</h4>
+          <p>Maintains the satellite's orientation and orbital position using gas thrusters and reaction wheels.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHALLENGES -->
+  <section class="section dark-section" id="challenges">
+    <div class="container">
+      <div class="section-head light">
+        <span class="section-tag">07</span>
+        <h2>Issues &amp; Challenges</h2>
+      </div>
+
+      <div class="challenge-grid">
+        <div class="challenge-card">
+          <span class="ch-num">1</span>
+          <h3>New Manufacturing Paradigm</h3>
+          <p>The traditional model of highly specialized, one-at-a-time satellite manufacturing is giving way to assembly-line production using common buses and CAD-driven payload customization. Mass production, automated integration, and reduced testing after initial prototyping are now the norm.</p>
+        </div>
+        <div class="challenge-card">
+          <span class="ch-num">2</span>
+          <h3>High-Power Platforms</h3>
+          <p>Response to LEO/MEO deployment is large-aperture GEO systems with very high power. Earlier satellites were limited to 7–12 kW; new designs discuss flexible solar arrays generating 50–60 kW, with gallium arsenide/germanium multi-junction cells promising efficiencies above 30%.</p>
+        </div>
+        <div class="challenge-card wide">
+          <span class="ch-num">3</span>
+          <h3>Critical Future Technologies</h3>
+          <div class="tech-list">
+            <span>Advanced Batteries &amp; Fuel Cells</span>
+            <span>Phased Array Antennas</span>
+            <span>Multi-Spot Beam Systems</span>
+            <span>High-Frequency Devices (&gt;20 GHz)</span>
+            <span>Advanced Solar Cell Materials</span>
+            <span>Optical Components &amp; Subsystems</span>
+            <span>Radiation-Resistant Circuits</span>
+            <span>High-Data-Rate Network Technology</span>
+            <span>Lightweight High-Strength Materials</span>
+            <span>Thermal Dissipation Materials</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCLUSION -->
+  <section class="section conclusion-section">
+    <div class="container">
+      <div class="conclusion-box">
+        <span class="section-tag">Conclusion</span>
+        <h2>The Path Forward</h2>
+        <div class="conclusion-grid">
+          <div class="conclusion-point">
+            <h4>5G Integration</h4>
+            <p>Satellite communications will become compatible with 5G, reusing LDPC coding, Polar coding, and OFDM waveforms to maximise the synergies between satellite and terrestrial infrastructure.</p>
+          </div>
+          <div class="conclusion-point">
+            <h4>6G Convergence</h4>
+            <p>Beyond 5G, terrestrial mobile and high/medium/low orbit satellite systems will converge in 6G — creating a truly unified global communication fabric without coverage gaps.</p>
+          </div>
+          <div class="conclusion-point">
+            <h4>AI-Powered Systems</h4>
+            <p>Deep Reinforcement Learning, machine learning, and AI-driven beam management will improve efficiency, safety, and reliability — pushing satellite communications beyond what current standards achieve.</p>
+          </div>
+          <div class="conclusion-point">
+            <h4>Distributed Space Networks</h4>
+            <p>With SpaceX deploying Starlink and others following, Distributed Space Sensor Networks (DSSN) will become ubiquitous — though challenges in smart antenna design, routing, and re-addressability remain.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDENT PROFILE -->
+  <section class="section student-profile" id="student-profile">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">08</span>
+        <h2>Student Profile &amp; Bio</h2>
+      </div>
+
+      <div class="profile-grid">
+        <div class="profile-image-card fade-up">
+          <img src="kojo.jpeg" alt="Nketiah Wilberforce" class="profile-image" />
+          <div class="profile-image-caption">Satellite Communications Student</div>
+        </div>
+
+        <div class="profile-details fade-up">
+          <div class="profile-name">Nketiah Wilberforce</div>
+          <div class="profile-id">PUIT/24210081</div>
+
+
+          <div class="profile-bio">
+            <p>
+              Nketiah is interested in how satellite communications improve connectivity across distance.
+              His focus is on orbit selection, signal propagation, and how modern AI ideas can strengthen
+              wireless systems for better performance and reliability.
+            </p>
+            <p>
+              Through this project, he examined the fundamentals of satellite communications—covering history,
+              orbit types, frequency bands, and future directions such as 5G/6G convergence.
+            </p>
+          </div>
+
+          <div class="profile-highlights">
+            <div class="highlight"><span class="dot"></span> Focus: Data Communication</div>
+            <div class="highlight"><span class="dot"></span> Interest: Orbits &amp; Frequency Bands</div>
+            <div class="highlight"><span class="dot"></span> Goal: Clear insights for real-world satellite links</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-info">
+          <p class="footer-title">Satellite Communications</p>
+          <p>Nketiah Wilberforce · PUIT/24210081</p>
+          <p>Supervised by Dr. Harry Atieku-Boateng</p>
+          <p>Pentecost University · Data Communication · 3rd May 2026</p>
+        </div>
+        <div class="footer-links">
+          <p class="footer-ref-title">Key References</p>
+          <ul>
+            <li>Satellite Communication — Washington University CSE</li>
+            <li>Bruce R. Elbert — The Satellite Communication Applications Handbook</li>
+            <li>RAND Corporation — DAMA Concepts for Satellite Networks</li>
+            <li>Arthur C. Clarke — "Extra-Terrestrial Relays", 1945</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-copy">© 2026 Pentecost University · Data Communication Assignment</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
